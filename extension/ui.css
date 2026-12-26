@@ -1,0 +1,16 @@
+:root { color-scheme: light dark; --fg:#111827; --muted:#6b7280; --bg:#fff; --line:#e5e7eb; --accent:#b42318; }
+@media (prefers-color-scheme: dark) { :root { --fg:#f3f4f6; --muted:#9ca3af; --bg:#111827; --line:#374151; --accent:#f87171; } }
+* { box-sizing: border-box; }
+body { margin:0; font:14px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:var(--fg); background:var(--bg); }
+h1 { font-size:20px; margin:0 0 4px; }
+h2 { font-size:15px; margin:24px 0 8px; }
+p.muted, .muted { color:var(--muted); font-size:13px; margin:4px 0; }
+label { display:block; margin:10px 0 4px; font-weight:600; }
+label.inline { display:flex; align-items:center; gap:8px; font-weight:400; margin:6px 0; }
+input[type=password], input[type=text], select { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; background:transparent; color:inherit; font:inherit; }
+input[type=range] { width:100%; }
+button { padding:8px 14px; border-radius:8px; border:1px solid var(--line); background:transparent; color:inherit; font:inherit; cursor:pointer; }
+button.primary { background:var(--fg); color:var(--bg); border-color:var(--fg); }
+.row { display:flex; gap:8px; align-items:center; }
+.saved { color:#17733a; font-size:13px; }
+a { color:inherit; }
