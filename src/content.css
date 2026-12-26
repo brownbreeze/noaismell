@@ -1,0 +1,15 @@
+/* 검색 결과 페이지: 전에 판별한 글에 붙는 배지 */
+.nas-badge {
+  display: inline-block;
+  margin: 0 6px 2px 0;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font: 600 12px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  vertical-align: middle;
+  cursor: help;
+  white-space: nowrap;
+}
+.nas-good { background: #e3f5ec; color: #17733a; }
+.nas-normal { background: #fdf3cc; color: #8a6a00; }
+.nas-bad { background: #fde9d4; color: #b3600b; }
+.nas-worst { background: #fde4e1; color: #b42318; }

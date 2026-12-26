@@ -1,12 +1,13 @@
 {
   "name": "noaismell",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "검색 결과에서 AI가 쓴 것 같은 글을 흐리게/표시해주는 크롬 확장",
+  "description": "지금 보고 있는 글·영상·이미지가 AI로 만들어졌을 확률을 보여주는 크롬 확장",
   "license": "MIT",
   "scripts": {
-    "build": "esbuild src/background.js --bundle --format=esm --platform=browser --target=chrome120 --minify --outfile=extension/background.js",
-    "watch": "npm run build -- --watch"
+    "build": "node scripts/build.mjs",
+    "build:store": "node scripts/build.mjs --store",
+    "watch": "node scripts/build.mjs --watch"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0"

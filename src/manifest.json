@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "No AI Smell",
+  "version": "0.2.0",
+  "description": "지금 보고 있는 글·영상·이미지가 AI로 만들어졌을 확률을 대기오염 표시처럼 보여줍니다.",
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["storage", "contextMenus", "nativeMessaging"],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "No AI Smell" },
+  "options_page": "options.html"
+}
